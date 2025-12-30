@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f81cccadf4ed294197267315f75d576, type: 3}
+  m_Name: RecepiesList
+  m_EditorClassIdentifier: 
+  burgerRecepiesSOList:
+  - {fileID: 11400000, guid: ad241ead6c402b1439b6b0125aa659cb, type: 2}
+  - {fileID: 11400000, guid: d9a1ada891f67314e9840484262ae360, type: 2}
+  - {fileID: 11400000, guid: 03a676cfe0f89df49ac3f76639f80ede, type: 2}
+  - {fileID: 11400000, guid: a62ac85e94c2d3a4fa13a8da426ff92f, type: 2}
